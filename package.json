@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"FPS BONER multiplayer relay server — WebSocket rooms with 6-letter codes, up to 10 humans, persistent lobby","engines":{"node":">=18"},"main":"server.js","name":"fps-boner-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
