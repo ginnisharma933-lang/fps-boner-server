@@ -5,6 +5,8 @@
 // only routes messages and keeps the room/lobby alive between matches.
 'use strict';
 const http = require('http');
+const fs = require('fs');
+const path = require('path');
 const { WebSocketServer } = require('ws');
 
 const PORT = process.env.PORT || 8080;
@@ -178,14 +180,28 @@ function handle(ws, msg) {
   }
 }
 
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.svg': 'image/svg+xml' };
+const PUBLIC_DIR = path.join(__dirname, 'public');
 const server = http.createServer((req, res) => {
-  if (req.url === '/' || req.url === '/health') {
+  const urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
+  if (urlPath === '/health') {
     res.writeHead(200, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ ok: true, game: 'FPS BONER relay', rooms: rooms.size }));
-  } else {
-    res.writeHead(404);
-    res.end();
+    return res.end(JSON.stringify({ ok: true, game: 'FPS BONER relay', rooms: rooms.size }));
   }
+  const rel = urlPath === '/' ? 'index.html' : urlPath.replace(/^\/+/, '');
+  const file = path.normalize(path.join(PUBLIC_DIR, rel));
+  if (!file.startsWith(PUBLIC_DIR)) { res.writeHead(403); return res.end(); }
+  fs.readFile(file, (err, data) => {
+    if (err) { // SPA fallback to game
+      return fs.readFile(path.join(PUBLIC_DIR, 'index.html'), (e2, d2) => {
+        if (e2) { res.writeHead(404); return res.end(); }
+        res.writeHead(200, { 'Content-Type': MIME['.html'], 'Cache-Control': 'no-cache' });
+        res.end(d2);
+      });
+    }
+    res.writeHead(200, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
+    res.end(data);
+  });
 });
 
 const wss = new WebSocketServer({ server, maxPayload: 64 * 1024 });
