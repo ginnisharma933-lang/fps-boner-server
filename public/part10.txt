@@ -1,4 +1,4 @@
-sLTIuODYsMC4zOSwwLjAsMCwxXSxbOC41MSw5LjA5LC0yLjAsLTEuNzEsMC4zNywwLjAsMCwxXSxbOC41MSw4LjgsLTEuNDIsLTEuMTQsMC41MiwwLjAsMCwxXSxbOC41MSw4LjgsLTEuMTQsLTAuODUsMS4xOCwwLjAsMCwxXSxbOC41MSw4LjgsLTAuODUsLTAuNTYsMC41NCwwLjAsMCwxXSxbOC44LDkuMDksLTUuMTcsLTQuODgsMC40MSwwLjAsMCwxXSxbOC44LDkuMDksLTMuNzMsLTMuNDQsMS40OCwxLjM1LDAsMF0sWzguOCw5LjA5LC0zLjQ0LC0zLjE1LDEuNzEsMS41OCwwLDBdLFs4LjgsOS4zOCwtMi41OCwtMi4yOSwwLjM4LDAuMCwwLDFdLFs4LjgsOS4wOSwtMi4wLC0xLjcxLDEuNTYsMS40NCwwLDBdLFs4LjgsOS4wOSwtMS43MSwtMS40MiwwLjUyLDAuMCwwLDFdLFs4LjgsOS4wOSwtMS43MSwtMS40MiwxLjE5LDAuOSwwLDBdLFs5LjA5LDkuMzgsLTUuNDYsLTUuMTcsMS4wNiwwLjcsMCwwXSxbOS4wOSw5LjY2LC0zLjczLC0zLjQ0LDAuNCwwLjAsMCwxXSxbOS4wOSw5LjM4LC0zLjQ0LC0zLjE1LDEuNTgsMS40NSwwLDBdLFs5LjA5LDkuMzgsLTMuMTUsLTIuODYsMC40LDAuMCwwLDFdLFs5LjA5LDkuMzgsLTMuMTUsLTIuODYsMS42OSwxLjU3LDAsMF0sWzkuMDksOS4zOCwtMi44NiwtMi41OCwwLjM5LDAuMCwwLDFdLFs5LjA5LDkuMzgsLTIuNTgsLTIuMjksMS44NywxLjY0LDAsMF0sWzkuMDksOS4zOCwtMi4yOSwtMi4wLDAuOTEsMC4wLDAsMV0sWzkuMDksOS4zOCwtMi4wLC0xLjcxLDEuMDQsMC43MSwwLDBdLFs5LjM4LDkuOTUsLTUuNDYsLTUuMTcsMC43MiwwLjAsMCwxXSxbOS4zOCw5LjY2LC0zLjQ0LC0zLjE1LDEuNDUsMS4zMiwwLDBdLFs5LjM4LDkuNjYsLTMuMTUsLTIuODYsMC43NSwwLjAsMCwxXSxbOS4zOCw5LjY2LC0zLjE1LC0yLjg2LDEuNTYsMS40MywwLDBdLFs5LjM4LDkuNjYsLTIuODYsLTIuNTgsMS4yLDAuMCwwLDFdLFs5LjM4LDkuNjYsLTIuNTgsLTIuMjksMS4wNCwwLjAsMCwxXSxbOS42Niw5Ljk1LC00LjU5LC00LjMsMC40OSwwLjAsMCwxXSxbOS42NiwxMC4yNCwtNC4zLC0zLjczLDAuODEsMC4wLDAsMV0sWzkuNjYsOS45NSwtMy43MywtMy40NCwwLjgxLDAuMCwwLDFdLFs5LjY2LDkuOTUsLTMuNDQsLTMuMTUsMS4yLDAuMCwwLDFdLFs5LjY2LDkuOTUsLTMuMTUsLTIuODYsMS4wNCwwLjAsMCwxXSxbOS42Niw5Ljk1LC0yLjg2LC0yLjU4LDAuNzUsMC4wLDAsMV0sWzkuOTUsMTAuMjQsLTUuMTcsLTQuODgsMC43MiwwLjAsMCwxXSxbOS45NSwxMC4yNCwtNC44OCwtNC41OSwxLjA5LDAuODIsMCwwXSxbOS45NSwxMC4yNCwtNC41OSwtNC4zLDAuNSwwLjAsMCwxXSxbOS45NSwxMC4yNCwtMy43MywtMy40NCwxLjAyLDAuMCwwLDFdLFsxMC4yNCwxMC41MywtNC44OCwtNC41OSwxLjA2LDAuMCwwLDFdLFsxMC4yNCwxMC41MywtNC4zLC00LjAyLDAuNjMsMC4wLDAsMV1dOwp2YXIgU0hPT1RIT1VTRV9ST1VURVM9eyJldyI6IHsiTG9uZyI6IFtbMjQuMCwgMC4wXSwgWzIxLjAsIC01LjVdLCBbMjAuNSwgLTYuMF0sIFsxNS4wLCAtOC41XSwgWzguNSwgLTcuNV0sIFs3LjAsIC02LjVdLCBbNi41LCAtNy4wXSwgWzYuMCwgLTcuNV0sIFszLjUsIC0xMS41XSwgWzEuNSwgLTUuNV0sIFstMy4wLCAtNS41XSwgWy0zLjUsIC02LjBdLCBbLTQuNSwgLTcuMF0sIFstNC41LCAtOS41XSwgWy0zLjUsIC0xMS41XSwgWy00LjUsIC04LjBdLCBbLTYuMCwgLTYuNV0sIFstMTMuMCwgLTcuNV0sIFstMTUuMCwgLTkuNV0sIFstMTYuMCwgLTkuNV0sIFstMjEuMiwgLTMuNF0sIFstMjQuMCwgMC4wXV0sICJNaWQiOiBbWzI0LjAsIDAuMF0sIFsyMS4wLCAtNS41XSwgWzIwLjUsIC02LjBdLCBbMTUuMCwgLTguNV0sIFsxMy41LCAtOC41XSwgWzguNSwgLTYuMF0sIFs4LjAsIC01LjVdLCBbNy4wLCAtNC41XSwgWzAuNywgMC40XSwgWzAuNSwgMi4wXSwgWy03LjQsIDMuNV0sIFstOC41LCAzLjVdLCBbLTcuMCwgMy41XSwgWy02LjUsIDMuMF0sIFstNi41LCAtMC41XSwgWy03LjAsIC0xLjBdLCBbLTEyLjUsIC02LjhdLCBbLTE1LjAsIC05LjVdLCBbLTE2LjAsIC05LjVdLCBbLTE2LjUsIC05LjBdLCBbLTE3LjAsIC00LjVdLCBbLTIxLjAsIC0yLjVdLCBbLTIxLjUsIC0yLjBdLCBbLTI0LjAsIDAuMF1dLCAiVHVubmVsIjogW1syNC4wLCAwLjBdLCBbMTkuMywgNi41XSwgWzE2LjAsIDExLjBdLCBbMTQuNSwgNS41XSwgWzExLjAsIDUuMF0sIFs2LjUsIDMuNV0sIFswLjUsIDMuNV0sIFstMS4wLCA1LjBdLCBbLTYuMCwgNi41XSwgWy0xMy4wLCAxMC4wXSwgWy0xNC4wLCAxMS4wXSwgWy0xNi4wLCAxMS4wXSwgWy0yMS41LCA1LjVdLCBbLTI0LjAsIDAuMF1dfSwgIndlIjogeyJMb25nIjogW1stMjQuMCwgMC4wXSwgWy0xOC44LCAtNi4xXSwgWy0xNi4wLCAtOS41XSwgWy0xMC4wLCAtOC4wXSwgWy04LjUsIC02LjVdLCBbLTUuNSwgLTcuMF0sIFstNS4wLCAtNy41XSwgWy00LjUsIC04LjBdLCBbLTMuNSwgLTExLjVdLCBbLTQuNSwgLTguMF0sIFstNC41LCAtNy4wXSwgWy0zLjUsIC02LjBdLCBbLTMuMCwgLTUuNV0sIFsxLjUsIC01LjVdLCBbMy41LCAtMTEuNV0sIFs2LjAsIC03LjVdLCBbNi41LCAtNy4wXSwgWzEyLjAsIC03LjBdLCBbMTMuNSwgLTguNV0sIFsxNS4wLCAtOC41XSwgWzIwLjUsIC02LjBdLCBbMjEuMCwgLTUuNV0sIFsyNC4wLCAwLjBdXSwgIk1pZCI6IFtbLTI0LjAsIDAuMF0sIFstMjEuNSwgLTIuMF0sIFstMjEuMCwgLTIuNV0sIFstMTcuMCwgLTQuNV0sIFstMTYuNSwgLTkuMF0sIFstMTYuMCwgLTkuNV0sIFstMTUuMCwgLTkuNV0sIFstOS41LCAtMy43XSwgWy03LjAsIC0xLjBdLCBbLTYuNSwgLTAuNV0sIFstNi41LCAzLjBdLCBbLTcuMCwgMy41XSwgWy04LjUsIDMuNV0sIFstMi41LCAzLjBdLCBbMC41LCAyLjBdLCBbMi4wLCAtMS4wXSwgWzcuMCwgLTQuNV0sIFs4LjAsIC01LjVdLCBbOC41LCAtNi4wXSwgWzE0LjAsIC04LjVdLCBbMTUuMCwgLTguNV0sIFsyMC41LCAtNi4wXSwgWzIxLjAsIC01LjVdLCBbMjQuMCwgMC4wXV0sICJUdW5uZWwiOiBbWy0yNC4wLCAwLjBdLCBbLTIxLjUsIDUuNV0sIFstMTYuMCwgMTEuMF0sIFstMTQuMCwgMTEuMF0sIFstNy4xLCA2LjldLCBbLTYuMCwgNi41XSwgWy0xLjAsIDUuMF0sIFswLjUsIDMuNV0sIFs4LjAsIDMuNV0sIFsxMS4wLCA1LjBdLCBbMTQuNSwgNS41XSwgWzE2LjAsIDExLjBdLCBbMjAuNywgNC41XSwgWzI0LjAsIDAuMF1dfX07CnZhciBTSE9PVEhPVVNFX0NPVkVSUz1bWzIwLjksIC01LjVdLCBbLTIxLjYsIDMuOF0sIFsxMC4yLCAtOS4yXSwgWy0xMC4yLCA5LjJdLCBbNi4yLCAzLjRdLCBbLTYuMiwgLTQuMl0sIFsxNi41LCA0LjZdLCBbLTE2LjUsIC00LjZdLCBbMS44LCAtNi4wXSwgWy0wLjgsIDYuOF0sIFsyMywgLTExXSwgWy0yMS44LCAxMS41XSwgWzEyLjgsIDEyLjZdLCBbLTEyLjgsIC0xMi42XV07CnZhciBTSE9PVEhPVVNFX0ZGQT1bWy0yNS41LCAwXSwgWzI1LjUsIDBdLCBbLTI1LjUsIC0xMV0sIFsyNS41LCAxMV0sIFstMjUuNSwgMTFdLCBbMjUuNSwgLTExXSwgWzMuNSwgLTExLjNdLCBbLTMuNSwgLTExLjNdLCBbMCwgMTIuOF0sIFstMTEsIC01LjVdLCBbMTEsIDUuNV0sIFstMTEsIDZdLCBbMTEsIC01LjVdLCBbNS41LCAtNS41XSwgWy01LjUsIDUuOF0sIFsyMSwgNS41XSwgWy0yMSwgLTUuNV0sIFsxMywgNS44XSwgWy0xMywgMTIuM11dOwo=),
+AuOTcsMC4wLDAsMV0sWzguNTEsOC44LC01LjE3LC00Ljg4LDAuNTksMC4wLDAsMV0sWzguNTEsOC44LC00Ljg4LC00LjU5LDAuNzMsMC4wLDAsMV0sWzguNTEsOC44LC0zLjczLC0zLjQ0LDEuNTksMS40NywwLDBdLFs4LjUxLDkuNjYsLTMuNDQsLTMuMTUsMC40LDAuMCwwLDFdLFs4LjUxLDkuMDksLTMuMTUsLTIuODYsMC4zOSwwLjAsMCwxXSxbOC41MSw5LjA5LC0yLjAsLTEuNzEsMC4zNywwLjAsMCwxXSxbOC41MSw4LjgsLTEuNDIsLTEuMTQsMC41MiwwLjAsMCwxXSxbOC41MSw4LjgsLTEuMTQsLTAuODUsMS4xOCwwLjAsMCwxXSxbOC41MSw4LjgsLTAuODUsLTAuNTYsMC41NCwwLjAsMCwxXSxbOC44LDkuMDksLTUuMTcsLTQuODgsMC40MSwwLjAsMCwxXSxbOC44LDkuMDksLTMuNzMsLTMuNDQsMS40OCwxLjM1LDAsMF0sWzguOCw5LjA5LC0zLjQ0LC0zLjE1LDEuNzEsMS41OCwwLDBdLFs4LjgsOS4zOCwtMi41OCwtMi4yOSwwLjM4LDAuMCwwLDFdLFs4LjgsOS4wOSwtMi4wLC0xLjcxLDEuNTYsMS40NCwwLDBdLFs4LjgsOS4wOSwtMS43MSwtMS40MiwwLjUyLDAuMCwwLDFdLFs4LjgsOS4wOSwtMS43MSwtMS40MiwxLjE5LDAuOSwwLDBdLFs5LjA5LDkuMzgsLTUuNDYsLTUuMTcsMS4wNiwwLjcsMCwwXSxbOS4wOSw5LjY2LC0zLjczLC0zLjQ0LDAuNCwwLjAsMCwxXSxbOS4wOSw5LjM4LC0zLjQ0LC0zLjE1LDEuNTgsMS40NSwwLDBdLFs5LjA5LDkuMzgsLTMuMTUsLTIuODYsMC40LDAuMCwwLDFdLFs5LjA5LDkuMzgsLTMuMTUsLTIuODYsMS42OSwxLjU3LDAsMF0sWzkuMDksOS4zOCwtMi44NiwtMi41OCwwLjM5LDAuMCwwLDFdLFs5LjA5LDkuMzgsLTIuNTgsLTIuMjksMS44NywxLjY0LDAsMF0sWzkuMDksOS4zOCwtMi4yOSwtMi4wLDAuOTEsMC4wLDAsMV0sWzkuMDksOS4zOCwtMi4wLC0xLjcxLDEuMDQsMC43MSwwLDBdLFs5LjM4LDkuOTUsLTUuNDYsLTUuMTcsMC43MiwwLjAsMCwxXSxbOS4zOCw5LjY2LC0zLjQ0LC0zLjE1LDEuNDUsMS4zMiwwLDBdLFs5LjM4LDkuNjYsLTMuMTUsLTIuODYsMC43NSwwLjAsMCwxXSxbOS4zOCw5LjY2LC0zLjE1LC0yLjg2LDEuNTYsMS40MywwLDBdLFs5LjM4LDkuNjYsLTIuODYsLTIuNTgsMS4yLDAuMCwwLDFdLFs5LjM4LDkuNjYsLTIuNTgsLTIuMjksMS4wNCwwLjAsMCwxXSxbOS42Niw5Ljk1LC00LjU5LC00LjMsMC40OSwwLjAsMCwxXSxbOS42NiwxMC4yNCwtNC4zLC0zLjczLDAuODEsMC4wLDAsMV0sWzkuNjYsOS45NSwtMy43MywtMy40NCwwLjgxLDAuMCwwLDFdLFs5LjY2LDkuOTUsLTMuNDQsLTMuMTUsMS4yLDAuMCwwLDFdLFs5LjY2LDkuOTUsLTMuMTUsLTIuODYsMS4wNCwwLjAsMCwxXSxbOS42Niw5Ljk1LC0yLjg2LC0yLjU4LDAuNzUsMC4wLDAsMV0sWzkuOTUsMTAuMjQsLTUuMTcsLTQuODgsMC43MiwwLjAsMCwxXSxbOS45NSwxMC4yNCwtNC44OCwtNC41OSwxLjA5LDAuODIsMCwwXSxbOS45NSwxMC4yNCwtNC41OSwtNC4zLDAuNSwwLjAsMCwxXSxbOS45NSwxMC4yNCwtMy43MywtMy40NCwxLjAyLDAuMCwwLDFdLFsxMC4yNCwxMC41MywtNC44OCwtNC41OSwxLjA2LDAuMCwwLDFdLFsxMC4yNCwxMC41MywtNC4zLC00LjAyLDAuNjMsMC4wLDAsMV1dOwp2YXIgU0hPT1RIT1VTRV9ST1VURVM9eyJldyI6IHsiTG9uZyI6IFtbMjQuMCwgMC4wXSwgWzIxLjAsIC01LjVdLCBbMjAuNSwgLTYuMF0sIFsxNS4wLCAtOC41XSwgWzguNSwgLTcuNV0sIFs3LjAsIC02LjVdLCBbNi41LCAtNy4wXSwgWzYuMCwgLTcuNV0sIFszLjUsIC0xMS41XSwgWzEuNSwgLTUuNV0sIFstMy4wLCAtNS41XSwgWy0zLjUsIC02LjBdLCBbLTQuNSwgLTcuMF0sIFstNC41LCAtOS41XSwgWy0zLjUsIC0xMS41XSwgWy00LjUsIC04LjBdLCBbLTYuMCwgLTYuNV0sIFstMTMuMCwgLTcuNV0sIFstMTUuMCwgLTkuNV0sIFstMTYuMCwgLTkuNV0sIFstMjEuMiwgLTMuNF0sIFstMjQuMCwgMC4wXV0sICJNaWQiOiBbWzI0LjAsIDAuMF0sIFsyMS4wLCAtNS41XSwgWzIwLjUsIC02LjBdLCBbMTUuMCwgLTguNV0sIFsxMy41LCAtOC41XSwgWzguNSwgLTYuMF0sIFs4LjAsIC01LjVdLCBbNy4wLCAtNC41XSwgWzAuNywgMC40XSwgWzAuNSwgMi4wXSwgWy03LjQsIDMuNV0sIFstOC41LCAzLjVdLCBbLTcuMCwgMy41XSwgWy02LjUsIDMuMF0sIFstNi41LCAtMC41XSwgWy03LjAsIC0xLjBdLCBbLTEyLjUsIC02LjhdLCBbLTE1LjAsIC05LjVdLCBbLTE2LjAsIC05LjVdLCBbLTE2LjUsIC05LjBdLCBbLTE3LjAsIC00LjVdLCBbLTIxLjAsIC0yLjVdLCBbLTIxLjUsIC0yLjBdLCBbLTI0LjAsIDAuMF1dLCAiVHVubmVsIjogW1syNC4wLCAwLjBdLCBbMTkuMywgNi41XSwgWzE2LjAsIDExLjBdLCBbMTQuNSwgNS41XSwgWzExLjAsIDUuMF0sIFs2LjUsIDMuNV0sIFswLjUsIDMuNV0sIFstMS4wLCA1LjBdLCBbLTYuMCwgNi41XSwgWy0xMy4wLCAxMC4wXSwgWy0xNC4wLCAxMS4wXSwgWy0xNi4wLCAxMS4wXSwgWy0yMS41LCA1LjVdLCBbLTI0LjAsIDAuMF1dfSwgIndlIjogeyJMb25nIjogW1stMjQuMCwgMC4wXSwgWy0xOC44LCAtNi4xXSwgWy0xNi4wLCAtOS41XSwgWy0xMC4wLCAtOC4wXSwgWy04LjUsIC02LjVdLCBbLTUuNSwgLTcuMF0sIFstNS4wLCAtNy41XSwgWy00LjUsIC04LjBdLCBbLTMuNSwgLTExLjVdLCBbLTQuNSwgLTguMF0sIFstNC41LCAtNy4wXSwgWy0zLjUsIC02LjBdLCBbLTMuMCwgLTUuNV0sIFsxLjUsIC01LjVdLCBbMy41LCAtMTEuNV0sIFs2LjAsIC03LjVdLCBbNi41LCAtNy4wXSwgWzEyLjAsIC03LjBdLCBbMTMuNSwgLTguNV0sIFsxNS4wLCAtOC41XSwgWzIwLjUsIC02LjBdLCBbMjEuMCwgLTUuNV0sIFsyNC4wLCAwLjBdXSwgIk1pZCI6IFtbLTI0LjAsIDAuMF0sIFstMjEuNSwgLTIuMF0sIFstMjEuMCwgLTIuNV0sIFstMTcuMCwgLTQuNV0sIFstMTYuNSwgLTkuMF0sIFstMTYuMCwgLTkuNV0sIFstMTUuMCwgLTkuNV0sIFstOS41LCAtMy43XSwgWy03LjAsIC0xLjBdLCBbLTYuNSwgLTAuNV0sIFstNi41LCAzLjBdLCBbLTcuMCwgMy41XSwgWy04LjUsIDMuNV0sIFstMi41LCAzLjBdLCBbMC41LCAyLjBdLCBbMi4wLCAtMS4wXSwgWzcuMCwgLTQuNV0sIFs4LjAsIC01LjVdLCBbOC41LCAtNi4wXSwgWzE0LjAsIC04LjVdLCBbMTUuMCwgLTguNV0sIFsyMC41LCAtNi4wXSwgWzIxLjAsIC01LjVdLCBbMjQuMCwgMC4wXV0sICJUdW5uZWwiOiBbWy0yNC4wLCAwLjBdLCBbLTIxLjUsIDUuNV0sIFstMTYuMCwgMTEuMF0sIFstMTQuMCwgMTEuMF0sIFstNy4xLCA2LjldLCBbLTYuMCwgNi41XSwgWy0xLjAsIDUuMF0sIFswLjUsIDMuNV0sIFs4LjAsIDMuNV0sIFsxMS4wLCA1LjBdLCBbMTQuNSwgNS41XSwgWzE2LjAsIDExLjBdLCBbMjAuNywgNC41XSwgWzI0LjAsIDAuMF1dfX07CnZhciBTSE9PVEhPVVNFX0NPVkVSUz1bWzIwLjksIC01LjVdLCBbLTIxLjYsIDMuOF0sIFsxMC4yLCAtOS4yXSwgWy0xMC4yLCA5LjJdLCBbNi4yLCAzLjRdLCBbLTYuMiwgLTQuMl0sIFsxNi41LCA0LjZdLCBbLTE2LjUsIC00LjZdLCBbMS44LCAtNi4wXSwgWy0wLjgsIDYuOF0sIFsyMywgLTExXSwgWy0yMS44LCAxMS41XSwgWzEyLjgsIDEyLjZdLCBbLTEyLjgsIC0xMi42XV07CnZhciBTSE9PVEhPVVNFX0ZGQT1bWy0yNS41LCAwXSwgWzI1LjUsIDBdLCBbLTI1LjUsIC0xMV0sIFsyNS41LCAxMV0sIFstMjUuNSwgMTFdLCBbMjUuNSwgLTExXSwgWzMuNSwgLTExLjNdLCBbLTMuNSwgLTExLjNdLCBbMCwgMTIuOF0sIFstMTEsIC01LjVdLCBbMTEsIDUuNV0sIFstMTEsIDZdLCBbMTEsIC01LjVdLCBbNS41LCAtNS41XSwgWy01LjUsIDUuOF0sIFsyMSwgNS41XSwgWy0yMSwgLTUuNV0sIFsxMywgNS44XSwgWy0xMywgMTIuM11dOwo=),
    textured with his 7 seamless textures (concrete / brick / ground /
    wood / container / roof / car) triplanar-projected per face, with
    the CC colour-variety tints baked as vertex colour per prop.
@@ -819,17 +819,20 @@ function gunModelKey(id,team){
    tinted differently for every gun, so AK wood, M4 matte polymer,
    AWP olive stock etc. each read as their own finish on simple geo. */
 var GUN_PALETTES={ // matName: [base, accent, roughness, metalness]
-  usp:{metal:[0x23272e,0x4a525e,.38,.68],polymer:[0x2e3238,0x171a1f,.78,.05],steel:[0x7e8894,0xc2ccd6,.32,.82]},
-  glock:{metal:[0x17191d,0x33383f,.42,.6],polymer:[0x1d1f23,0x0e1013,.86,.03],steel:[0x565e68,0x8a949f,.36,.78]},
-  ak:{metal:[0x1f2226,0x454c56,.42,.66],wood:[0x8a5527,0x5c3614,.6,.04],steel:[0x5e666f,0x9aa4ae,.38,.78]},
-  m4:{metal:[0x262a30,0x565e68,.45,.6],polymer:[0x1e2126,0x343a42,.8,.04],steel:[0x6e767f,0xaab4be,.36,.8]},
-  mp5:{metal:[0x202329,0x484f59,.4,.64],polymer:[0x24272c,0x3a4048,.78,.05],steel:[0x767f89,0xb4bec8,.34,.82]},
-  mp7:{metal:[0x2c3036,0x5c646e,.46,.58],polymer:[0x35302a,0x55483a,.8,.04],steel:[0x6a727c,0xa2acb6,.38,.8]},
-  pump:{metal:[0x1d2126,0x424a54,.4,.68],wood:[0x9a6530,0x663f18,.62,.04],steel:[0x707882,0xb0bac4,.34,.82]},
-  awp:{metal:[0x22262c,0x4e565f,.42,.62],olive:[0x55663f,0x39462a,.74,.04],steel:[0x8b95a0,0xd2dae2,.3,.85]},
-  reddot:{metal:[0x1f2329,0x4a515b,.44,.6]},
-  scope2:{metal:[0x23272d,0x525a64,.42,.62]},
-  eotech:{metal:[0x252a30,0x565f69,.46,.58],dark:[0x14171b,0x2c3138,.6,.4]}
+  /* bright enough to read in FPP with no env map: mid-grey bases +
+     low metalness (the old near-black/high-metal palettes crushed
+     every pack gun to a black silhouette, optics invisible on cards) */
+  usp:{metal:[0x454e59,0x7d8896,.42,.32],polymer:[0x4a515b,0x2e343c,.78,.05],steel:[0xaab4be,0xdde6ee,.34,.45]},
+  glock:{metal:[0x363d46,0x626c78,.44,.32],polymer:[0x3a4048,0x22272e,.84,.04],steel:[0x8a949f,0xc2ccd6,.38,.45]},
+  ak:{metal:[0x3e454f,0x707a87,.44,.32],wood:[0xa8703a,0x7a4c22,.6,.04],steel:[0x8a949f,0xc8d2dc,.4,.45]},
+  m4:{metal:[0x46505c,0x7e8a97,.46,.3],polymer:[0x3d444e,0x5c656f,.8,.05],steel:[0x9aa4ae,0xd2dae2,.38,.45]},
+  mp5:{metal:[0x424a55,0x76828f,.42,.32],polymer:[0x454c56,0x626b76,.78,.05],steel:[0xa2acb6,0xd6dee6,.36,.45]},
+  mp7:{metal:[0x4c545f,0x848e9a,.46,.3],polymer:[0x595046,0x7a6c58,.8,.05],steel:[0x98a2ac,0xc8d2dc,.4,.45]},
+  pump:{metal:[0x3e454f,0x707a87,.42,.32],wood:[0xb27a3e,0x7e5226,.62,.04],steel:[0x9aa4ae,0xd2dae2,.36,.45]},
+  awp:{metal:[0x424a55,0x76828f,.44,.32],olive:[0x6d7f52,0x4c5c38,.74,.04],steel:[0xb4bec8,0xe2eaf2,.32,.45]},
+  reddot:{metal:[0x4a545f,0x848e9a,.44,.3]},
+  scope2:{metal:[0x4d5763,0x88929e,.42,.3]},
+  eotech:{metal:[0x4a545f,0x848e9a,.46,.3],dark:[0x343b44,0x565f69,.6,.25]}
 };
 var _gunMats={};
 function gunModelMat(name,mk){
@@ -840,13 +843,14 @@ function gunModelMat(name,mk){
   var pal=(GUN_PALETTES[mk]||{})[name]||[0x2a2e34,0x565e68,.5,.5];
   var kind=name==="wood"?"wood":name==="steel"?"steel":
     (name==="polymer"||name==="olive")?"polymer":"metal";
-  var m=new THREE.MeshStandardMaterial({color:pal[0],roughness:pal[2],metalness:pal[3]});
+  var m=new THREE.MeshStandardMaterial({color:pal[0],roughness:pal[2],metalness:pal[3],
+    emissive:pal[0],emissiveIntensity:.16}); // shadow lift, same in FPP/card/showroom
   var accent=new THREE.Color(pal[1]);
   m.onBeforeCompile=function(sh){
     sh.uniforms.uAccent={value:accent};
-    sh.vertexShader="varying vec3 vGP;\n"+sh.vertexShader.replace(
-      "#include <begin_vertex>","#include <begin_vertex>\n vGP=position;");
-    sh.fragmentShader=("varying vec3 vGP;\nuniform vec3 uAccent;\n"+
+    sh.vertexShader="varying vec3 vGP;varying vec3 vGN;\n"+sh.vertexShader.replace(
+      "#include <begin_vertex>","#include <begin_vertex>\n vGP=position;vGN=normal;");
+    sh.fragmentShader=("varying vec3 vGP;varying vec3 vGN;\nuniform vec3 uAccent;\n"+
       "float gHash(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}\n"+
       "float gNoise(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);\n"+
       " return mix(mix(mix(gHash(i),gHash(i+vec3(1,0,0)),f.x),"+
@@ -857,15 +861,21 @@ function gunModelMat(name,mk){
       "#include <color_fragment>\n"+
       (kind==="wood"
         ?"float grain=.5+.5*sin(vGP.z*160.+gNoise(vGP*36.)*14.+vGP.y*22.);\n"+
-         "diffuseColor.rgb=mix(diffuseColor.rgb,uAccent,smoothstep(.35,.85,grain)*.75);\n"+
-         "diffuseColor.rgb*=.92+.16*gNoise(vGP*90.);\n"
+         "diffuseColor.rgb=mix(diffuseColor.rgb,uAccent,smoothstep(.35,.85,grain)*.65);\n"+
+         "diffuseColor.rgb*=.95+.1*gNoise(vGP*90.);\n"
         :kind==="polymer"
-        ?"float spk=gHash(floor(vGP*300.));\n"+
-         "diffuseColor.rgb=mix(diffuseColor.rgb,uAccent,step(.82,spk)*.5);\n"+
-         "diffuseColor.rgb*=.9+.2*gNoise(vGP*26.);\n"
-        :"float brush=.5+.5*sin(vGP.y*520.+gNoise(vGP*60.)*6.);\n"+
-         "diffuseColor.rgb=mix(diffuseColor.rgb,uAccent,brush*.28);\n"+
-         "diffuseColor.rgb*=.93+.14*gNoise(vGP*120.);\n"));
+        ?"float spk=gHash(floor(vGP*900.));\n"+
+         "diffuseColor.rgb=mix(diffuseColor.rgb,uAccent,step(.86,spk)*.32);\n"+
+         "diffuseColor.rgb*=.96+.09*gNoise(vGP*48.);\n"
+        :"float brush=.5+.5*sin(vGP.y*900.+gNoise(vGP*90.)*6.);\n"+
+         "diffuseColor.rgb=mix(diffuseColor.rgb,uAccent,brush*.22);\n"+
+         "diffuseColor.rgb*=.96+.09*gNoise(vGP*220.);\n")+
+      /* machined detail: fine panel lines + top-face and edge lift */
+      "vec3 gAn=abs(normalize(vGN));\n"+
+      "float gLine=smoothstep(.46,.5,abs(fract(vGP.z*46.)-.5))*smoothstep(.46,.5,abs(fract(vGP.y*46.)-.5));\n"+
+      "diffuseColor.rgb*=1.-.10*(1.-gLine)*step(.6,gAn.x);\n"+
+      "diffuseColor.rgb*=1.+.14*max(vGN.y,0.);\n"+
+      "diffuseColor.rgb=mix(diffuseColor.rgb,uAccent,.18*pow(1.-max(gAn.x,max(gAn.y,gAn.z)),2.));\n");
   };
   m.customProgramCacheKey=function(){return "gunmat-"+kind+"-"+key;};
   return _gunMats[key]=m;
@@ -1739,7 +1749,8 @@ function collide(pos,r,feetY,mantle){
   var feet=feetY==null?(pos.y||0):feetY;
   for(var i=0;i<colliders.length;i++){var c=colliders[i];
     if(c.h<=feet+.55)continue;               // top at/below step height: standing on / jumping over it
-    if(mantle&&c.stand&&c.h<=feet+1.0)continue; // airborne/sliding mantle onto a standable top (player only; bots path around)
+    if(mantle===2&&c.step)continue; // bots step over window sills so a B-yard spawn/route is never trapped
+    if(mantle&&mantle!==2&&c.stand&&c.h<=feet+1.0)continue; // airborne/sliding mantle onto a standable top (player only; bots path around)
     if((c.y0||0)>feet+1.75)continue;         // overhead prop (stacked crate) never blocks the body
     var nx=clamp(pos.x,c.x1,c.x2),nz=clamp(pos.z,c.z1,c.z2);
     var dx=pos.x-nx,dz=pos.z-nz,d2=dx*dx+dz*dz;
@@ -2037,10 +2048,10 @@ function renderCardModel(key){
         _cardRenderer.setSize(768,288,false);
         _cardRenderer.outputEncoding=THREE.sRGBEncoding;
         _cardRenderer.toneMapping=THREE.ACESFilmicToneMapping;
-        _cardRenderer.toneMappingExposure=1.38;
+        _cardRenderer.toneMappingExposure=1.55;
         _cardScene=new THREE.Scene();
-        _cardScene.add(new THREE.HemisphereLight(0xe8f2fa,0x453b2e,1.15));
-        var keyL=new THREE.DirectionalLight(0xfff1dd,2.0);
+        _cardScene.add(new THREE.HemisphereLight(0xe8f2fa,0x453b2e,1.45));
+        var keyL=new THREE.DirectionalLight(0xfff1dd,2.35);
         keyL.position.set(1.5,2.5,3);_cardScene.add(keyL);
         var rimL=new THREE.DirectionalLight(0x9fc8ff,.75);
         rimL.position.set(-2.5,1.2,-2);_cardScene.add(rimL);
@@ -2060,8 +2071,15 @@ function renderCardModel(key){
       _cardCam.top=halfW/asp;_cardCam.bottom=-halfW/asp;
       _cardCam.updateProjectionMatrix();
       _cardRenderer.render(_cardScene,_cardCam);
-      _cardRenders[key]=_cardRenderer.domElement.toDataURL("image/png");
+      /* blank guard: sample the frame; if the model did not actually
+         paint (context hiccup / dark-on-transparent), keep the
+         embedded sprite instead of blanking the card */
+      var gl=_cardRenderer.getContext(),px=new Uint8Array(4*64),painted=0;
+      for(var sy=0;sy<8;sy++){gl.readPixels(48+sy*96,36+sy*28,8,1,gl.RGBA,gl.UNSIGNED_BYTE,px);
+        for(var sx=0;sx<8;sx++)if(px[sx*4+3]>24&&(px[sx*4]+px[sx*4+1]+px[sx*4+2])>60)painted++;}
       _cardScene.remove(wrap);
+      if(painted<3){_cardRenders[key]=null;return;}
+      _cardRenders[key]=_cardRenderer.domElement.toDataURL("image/png");
       document.querySelectorAll('img[data-cardkey="'+key+'"]')
         .forEach(function(im){im.src=_cardRenders[key];});
     }catch(err){_cardRenders[key]=null;}
@@ -2789,11 +2807,31 @@ var dmBots=[];
 var DM_NAMES={ct:["Viper","Ghost","Blitz","Sable","Havoc"],t:["Jackal","Raven","Cobra","Nomad","Reaper"]};
 var FFA_NAMES=["Viper","Ghost","Jackal","Raven","Blitz","Havoc","Cobra","Nomad"];
 /* FFA spawn points spread over Long / Mid / Tunnel + both spawns */
-var FFA_SPAWNS=[[-26,0],[26,0],[-24,-8],[24,8],[-19,-14.5],[19,14.5],[0,-14.5],[0,14.5],
-  [-9,1.5],[9,-1.5],[-19,14.5],[19,-14.5],[-24,8],[24,-8],[10,-14.5],[-10,14.8],[-2.5,0],[2.5,0]];
+var FFA_SPAWNS=[[-26,0],[26,0],[-14,-7],[14,7],[-19,-14.5],[19,14.5],[0,-14.5],[0,14.5],
+  [-9,1.5],[9,-1.5],[-19,14.5],[19,-14.5],[-8,7],[12,-7],[10,-14.5],[-10,14.8],[-2.5,0],[2.5,0]];
 var FFA_SPAWNS_YARD=[[-16,0],[16,0],[-16,-8],[16,8],[-16,8],[16,-8],[0,-16],[0,16],
   [-11,-11],[11,11],[11,-11],[-11,11],[0,-9.6],[0,9.6],[-11.5,0],[11.5,0],
   [-13.8,-16.4],[13.8,16.4]];
+/* a spawn is only used if the body circle is clear of every solid
+   collider on the live map; otherwise ring-search outward for the
+   nearest clear spot, so no DM spawn (any map, any jitter) can ever
+   start inside a building/wall/crate or wedged in a corner */
+function spawnClearAt(x,z){
+  if(x<-ARENA.x+.5||x>ARENA.x-.5||z<-ARENA.z+.5||z>ARENA.z-.5)return false;
+  for(var i=0;i<colliders.length;i++){var c=colliders[i];
+    if(c.h<=.55||(c.y0||0)>1.75)continue;
+    var nx=clamp(x,c.x1,c.x2),nz=clamp(z,c.z1,c.z2),dx=x-nx,dz=z-nz;
+    if(dx*dx+dz*dz<.25)return false;}
+  return true;
+}
+function safeSpawn(sp){
+  if(spawnClearAt(sp.x,sp.z))return sp;
+  for(var rad=.5;rad<=7;rad+=.5)
+    for(var k=0;k<16;k++){
+      var a=k/16*Math.PI*2,x=sp.x+Math.cos(a)*rad,z=sp.z+Math.sin(a)*rad;
+      if(spawnClearAt(x,z))return {x:x,z:z,yaw:sp.yaw};}
+  return sp;
+}
 function ffaSpawnList(){return currentMap==="shipment"?FFA_SPAWNS_YARD:
   currentMap==="shoothouse"?SHOOTHOUSE_FFA:FFA_SPAWNS;}
 function ffaYaw(x,z){return Math.atan2(-x,-z);} // face map centre
@@ -2844,14 +2882,14 @@ function classicSpawnX(){return currentMap==="shipment"?16:
 function dmSpawnSlots(team){
   if(currentMap==="shipment"){
     var yx=team==="ct"?-16:16;
-    return [{x:yx,z:0},{x:yx,z:-5.5},{x:yx,z:5.5},{x:yx,z:-11},{x:yx,z:11}];
+    return [{x:yx,z:0},{x:yx,z:-5.5},{x:yx,z:5.5},{x:yx,z:-12.5},{x:yx,z:12.5}];
   }
   if(currentMap==="shoothouse"){
     var sx=team==="ct"?-25.5:25.5;
     return [{x:sx,z:0},{x:sx,z:-6},{x:sx,z:6},{x:sx,z:-11},{x:sx,z:11}];
   }
   var x=team==="ct"?-26:26;
-  return [{x:x,z:0},{x:x,z:-7},{x:x,z:7},{x:x,z:-13},{x:x,z:13}]; // 5v5 team spawns
+  return [{x:x,z:0},{x:x,z:-3},{x:x,z:3},{x:x,z:-13},{x:x,z:13}]; // 5v5 team spawns (mid edges + Long/Tunnel, never inside a building)
 }
 function dmSpawnYaw(team){return team==="ct"?-Math.PI/2:Math.PI/2;}
 /* pick the team spawn slot farthest from living enemies (+ jitter) */
@@ -2922,9 +2960,9 @@ function setupDMMatch(){
   if(isNet()&&isDM())applyNetHumans();
 }
 function spawnDMActor(a,slotZ){
-  var sp=(slotZ&&typeof slotZ==="object")?slotZ:
+  var sp=safeSpawn((slotZ&&typeof slotZ==="object")?slotZ:
     slotZ==null?(isFFA()?ffaPickSpawn():dmPickSpawn(a.team)):
-    {x:(currentMap==="shoothouse"?(a.team==="ct"?-25.5:25.5):a.team==="ct"?-26:26),z:slotZ,yaw:dmSpawnYaw(a.team)};
+    {x:dmSpawnSlots(a.team)[0].x,z:slotZ,yaw:dmSpawnYaw(a.team)});
   a.pos.set(sp.x,0,sp.z);a.yaw=sp.yaw;
   a.hp=100;setArmor(a,"heavy",armorMax("heavy"));
   a.dead=false;a.deadT=0;a.protectT=2;a.flashT=0;a.reloadT=0;a.burst=0;
@@ -2955,7 +2993,7 @@ function applyLoadoutToPlayer(){
   setViewGun(G.equipped);
 }
 function respawnPlayer(spawn){
-  var sp=spawn||(isFFA()?ffaPickSpawn():dmPickSpawn(G.team));
+  var sp=safeSpawn(spawn||(isFFA()?ffaPickSpawn():dmPickSpawn(G.team)));
   player.pos.set(sp.x,0,sp.z);player.yaw=sp.yaw;player.pitch=0;
   player.vel.set(0,0,0);player.vy=0;player.jumpY=0;player.slideT=0;player.eye=1.62;
   player.hp=100;setArmor(player,"heavy",armorMax("heavy"));player.protectT=2;
@@ -2966,9 +3004,9 @@ function respawnPlayer(spawn){
   updateHUD();
 }
 function spawnMainBotDM(slotZ){
-  var sp=(slotZ&&typeof slotZ==="object")?slotZ:
+  var sp=safeSpawn((slotZ&&typeof slotZ==="object")?slotZ:
     slotZ==null?(isFFA()?ffaPickSpawn():dmPickSpawn(oppTeam())):
-    {x:(currentMap==="shoothouse"?(oppTeam()==="ct"?-25.5:25.5):oppTeam()==="ct"?-26:26),z:slotZ,yaw:dmSpawnYaw(oppTeam())};
+    {x:dmSpawnSlots(oppTeam())[0].x,z:slotZ,yaw:dmSpawnYaw(oppTeam())});
   bot.pos.set(sp.x,0,sp.z);bot.yaw=sp.yaw;
   bot.hp=100;setArmor(bot,"heavy",armorMax("heavy"));
   bot.dead=false;bot.deadT=0;bot.protectT=2;bot.flashT=0;bot.reloadT=0;bot.burst=0;
@@ -3450,14 +3488,14 @@ function updateDMActor(a,dt,now){
     a.slideT-=dt;
     var ss=lerp(3.8,10.2,clamp(a.slideT/.62,0,1))*wSpeed;
     a.vel.copy(a.slideDir).multiplyScalar(ss);
-    a.pos.addScaledVector(a.vel,dt);collide(a.pos,.45);
+    a.pos.addScaledVector(a.vel,dt);collide(a.pos,.45,undefined,2);
     if(a.slideT<=0)a.vel.copy(a.slideDir).multiplyScalar(4);
   }else{
     var desired=moveDir.clone().multiplyScalar(speed);
     var blend=1-Math.exp(-(speed>.1?9.5:13)*dt);
     a.vel.x=lerp(a.vel.x,desired.x,blend);
     a.vel.z=lerp(a.vel.z,desired.z,blend);
-    a.pos.addScaledVector(a.vel,dt);collide(a.pos,.45);
+    a.pos.addScaledVector(a.vel,dt);collide(a.pos,.45,undefined,2);
   }
   var act=Math.hypot(a.vel.x,a.vel.z);
   if(a.slideT<=0&&act>.5)a.walkT+=dt*act*1.78;
@@ -4117,7 +4155,7 @@ function updateBombBot(a,dt,now){
   a.vel.z=lerp(a.vel.z,desired.z,blend);
   var oldY=a.pos.y||0;
   a.pos.addScaledVector(a.vel,dt);a.pos.y=oldY;
-  collide(a.pos,.45);
+  collide(a.pos,.45,undefined,2);
   a.pos.y=groundHeightAt(a.pos.x,a.pos.z);
   var act=Math.hypot(a.vel.x,a.vel.z);
   if(act>.5)a.walkT=(a.walkT||0)+dt*act*1.78;
@@ -6328,7 +6366,7 @@ function navSteer(pos,dir){
     var px=pos.x+dx*1.5,pz=pos.z+dz*1.5;
     for(var i=0;i<colliders.length;i++){
       var c=colliders[i];
-      if(c.h<=.55||(c.y0||0)>1.75)continue;
+      if(c.h<=.55||c.step||(c.y0||0)>1.75)continue;
       if(px>c.x1-.45&&px<c.x2+.45&&pz>c.z1-.45&&pz<c.z2+.45)return true;
     }
     return false;
@@ -6345,9 +6383,9 @@ function navSteer(pos,dir){
   return best||dir;
 }
 var ROUTES={
-  Long:[[21,-8],[19,-14.5],[10,-14.5],[0,-14.5],[-10,-14.8],[-19,-14.5],[-24,-8],[-25,-2]],
+  Long:[[22,-11],[14,-14.5],[0,-14.5],[-14,-14.5],[-22,-11],[-25,-2]],
   Mid:[[18,1.5],[9,-1.5],[2.5,0],[-2.5,0],[-9,1.5],[-18,-1],[-24,0]],
-  Tunnel:[[21,8],[19,14.5],[10,14.5],[0,14.5],[-10,14.8],[-19,14.5],[-24,8],[-25,2]]
+  Tunnel:[[22,11],[19,14.5],[10,14.5],[0,14.5],[-10,14.8],[-19,14.5],[-22,11],[-25,2]]
 };
 function botShoot(now,targetRef){
   var W=wstats(bot.weapon,isDM()&&bot.gunTeam?bot.gunTeam:oppTeam());
@@ -6575,7 +6613,7 @@ function updateBot(dt,now){
       bot.slideT-=dt;
       var bss=lerp(3.8,10.2,clamp(bot.slideT/.62,0,1))*weaponSpeedFactor(bot,false);
       bot.vel.copy(bot.slideDir).multiplyScalar(bss);
-      bot.pos.addScaledVector(bot.vel,dt);collide(bot.pos,.45);
+      bot.pos.addScaledVector(bot.vel,dt);collide(bot.pos,.45,undefined,2);
       if(Math.random()<.8)burst(new THREE.Vector3(
         bot.pos.x-bot.slideDir.x*.4,.1,bot.pos.z-bot.slideDir.z*.4),
         0xd8c096,3,1.5,.45,.13,3.2);
@@ -6585,7 +6623,7 @@ function updateBot(dt,now){
       var blend=1-Math.exp(-(speed>.1?9.5:13)*dt); // accel / counter-strafe decel
       bot.vel.x=lerp(bot.vel.x,desired.x,blend);
       bot.vel.z=lerp(bot.vel.z,desired.z,blend);
-      bot.pos.addScaledVector(bot.vel,dt);collide(bot.pos,.45);
+      bot.pos.addScaledVector(bot.vel,dt);collide(bot.pos,.45,undefined,2);
     }
     var actualSpeed=Math.hypot(bot.vel.x,bot.vel.z);
     bot._speedNow=actualSpeed;
