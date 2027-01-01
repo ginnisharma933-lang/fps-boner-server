@@ -1,195 +1,12 @@
-=="loadout")botChar.group.visible=true;
-    else if(G.phase==="showroom"){botChar.group.visible=false;hideDMBots();}
-    if(showMenu){
-      poseCharacter(showCT,{t:menuT,idle:true,aimPitch:.04});
-      poseCharacter(showT,{t:menuT+2.1,idle:true,aimPitch:.04});
-      var ctSel=G.team==="ct";
-      showCT.group.position.z=lerp(showCT.group.position.z,ctSel?.34:-.12,Math.min(1,dt*6));
-      showT.group.position.z=lerp(showT.group.position.z,ctSel?-.12:.34,Math.min(1,dt*6));
-      var scCT=ctSel?1.09:.96,scT=ctSel?.96:1.09;
-      showCT.group.scale.setScalar(lerp(showCT.group.scale.x,scCT,Math.min(1,dt*6)));
-      showT.group.scale.setScalar(lerp(showT.group.scale.x,scT,Math.min(1,dt*6)));
-      showCT.group.rotation.y=.5+Math.sin(menuT*.45)*.12;
-      showT.group.rotation.y=-.5+Math.sin(menuT*.45+1.4)*.12;
-      var aspect=camera.aspect||1.7,distM=3.55;
-      if(Math.abs(camera.fov-40)>.05){camera.fov=lerp(camera.fov,40,Math.min(1,dt*6));camera.updateProjectionMatrix();}
-      var halfW=Math.tan(camera.fov*Math.PI/360)*distM*aspect;
-      var panelFrac=Math.min(545,(stage.clientWidth||900)*.52)/(stage.clientWidth||900);
-      var spacingFrac=1.48/(2*halfW);
-      var midFrac=Math.min(.86,panelFrac+.085+spacingFrac/2);
-      var camX=-16-(midFrac*2-1)*halfW;
-      camera.position.set(camX,1.42+Math.sin(menuT*.35)*.05,distM);
-      camera.lookAt(camX,.94,0);
-      vm.visible=false;
-    }else{
-      vm.visible=true;
-      // recoil recovery: held down while spraying so the climb stacks,
-      // then springs back to the aim point once you let go
-      var recAge=performance.now()-(G.lastShot||0);
-      var recRate=recAge<110?2.1:4.6;
-      G.recoil*=Math.exp(-dt*recRate);if(G.recoil<.0002)G.recoil=0;
-      G.recoilX=(G.recoilX||0)*Math.exp(-dt*(recAge<110?2.6:5.2));
-      if(Math.abs(G.recoilX)<.0002)G.recoilX=0;
-      G.bloom*=Math.exp(-dt*5);
-      var w2=curWeapon(),vs=vmState;
-      vs.t+=dt;
-      /* ---- movement state for CODM viewmodel motion ---- */
-      var joyMag=Math.hypot(joy.x,joy.y);
-      var moveAmt=(G.phase==="fight"||G.phase==="showroom")?clamp(Math.max(joyMag,(keys.w||keys.a||keys.s||keys.d)?.85:0),0,1):0;
-      var sprinting=(G.phase==="fight"||G.phase==="showroom")&&joyMag>.92&&joy.y<-.45&&!G.ads&&!firing&&
-        player.ground&&player.slideT<=0&&G.reloading<=0;
-      vs.sprint=lerp(vs.sprint,sprinting?1:0,Math.min(1,dt*(sprinting?7:11)));
-      vs.slide=lerp(vs.slide,player.slideT>0?1:0,Math.min(1,dt*10));
-      if(!vs.wasGround&&player.ground&&vs.prevVy<-2.2)vs.land=1; // landing dip
-      vs.wasGround=player.ground;vs.prevVy=player.vy;
-      if(vs.land>0)vs.land=Math.max(0,vs.land-dt*3.4);
-      var landCurve=Math.sin(Math.min(1,vs.land)*Math.PI);
-      var airT=player.ground?0:1;
-      // strafe lean / slide roll on the camera (slide roll eases to a
-      // slight tilt in ADS so the sight picture stays readable)
-      var leanT=clamp(-joy.x*.038,-.05,.05)+((keys.a?.03:0)-(keys.d?.03:0))
-        +vs.slide*.085*(1-.65*G.adsT);
-      vs.lean=lerp(vs.lean,leanT,Math.min(1,dt*8));
-      // walk/run bob phase (figure-8), faster + bigger in sprint
-      if(moveAmt>.12&&player.ground&&player.slideT<=0)
-        vs.bobPhase+=dt*(8.6+3.2*vs.sprint)*moveAmt;
-      var bobAmp=moveAmt*(1-G.adsT)*(player.ground?1:.25)*(player.slideT>0?0:1);
-      var bobX=Math.sin(vs.bobPhase)*.013*(1+.55*vs.sprint)*bobAmp;
-      var bobY=Math.sin(vs.bobPhase*2)*.0085*(1+.5*vs.sprint)*bobAmp;
-      // idle breathing sway when standing still
-      var idleAmp=(1-moveAmt)*(1-G.adsT);
-      var breathX=Math.sin(vs.t*.85)*.0022*idleAmp,breathY=Math.sin(vs.t*1.55)*.0032*idleAmp;
-      // weapon lag: gun trails opposite the look direction, then settles
-      if(vs.prevYaw===null){vs.prevYaw=player.yaw;vs.prevPitch=player.pitch;}
-      var yawVel=dt>0?clamp((player.yaw-vs.prevYaw)/dt,-7,7):0;
-      var pitchVel=dt>0?clamp((player.pitch-vs.prevPitch)/dt,-7,7):0;
-      vs.prevYaw=player.yaw;vs.prevPitch=player.pitch;
-      var swayScale=1-G.adsT; // zero in ADS: sight must sit exactly on the aim point
-      vs.swayX=lerp(vs.swayX,clamp(yawVel*.016,-.04,.04)*swayScale,Math.min(1,dt*9));
-      vs.swayY=lerp(vs.swayY,clamp(-pitchVel*.009,-.026,.026)*swayScale,Math.min(1,dt*9));
-      vs.swayR=lerp(vs.swayR,clamp(yawVel*.035,-.09,.09)*swayScale,Math.min(1,dt*9));
-      // wall pull-back: gun lowers/pulls in instead of clipping geometry
-      var wallD=rayWorld(eyePos(),lookDir(),1.05);
-      var pullT=clamp((.95-wallD)/.8,0,1);
-      vs.pull=lerp(vs.pull,pullT,Math.min(1,dt*14));
-      /* ---- camera ---- */
-      camera.position.set(player.pos.x,
-        player.eye-landCurve*.055+Math.sin(vs.bobPhase*2)*.007*bobAmp,player.pos.z);
-      camera.rotation.order="YXZ";
-      camera.rotation.y=player.yaw;
-      camera.rotation.x=player.pitch+G.recoil-landCurve*.012;
-      camera.rotation.z=vs.lean;
-      /* ---- ADS: fast smooth raise (~150ms) to the centred sight ---- */
-      G.adsT=clamp(G.adsT+(G.ads?dt/(w2==="dlq"?.22:.15):-dt/.13),0,1);
-      var adsPose=w2==="knife"?0:G.adsT*G.adsT*(3-2*G.adsT);
-      var baseFov=SENS.fov,vd=SENS.viewDist/100;
-      var optic=G.opticEquipped,oMag=curMag();
-      var vdApplies=w2!=="dlq"&&(!optic||optic==="reddot"||optic==="scope2"); // slider: iron/red-dot/2x
-      var adsFov=baseFov*WEAPONS[w2].zoom/75*(vdApplies?lerp(.94,1.13,vd):1);
-      if(oMag>1)adsFov*=1.6/oMag;        // 2x/3x/4x/DLQ-6x magnified ADS
-      else if(!optic)adsFov*=1.12;       // iron sights: a touch less zoom
-      var scopeOv=$("scopeOv"),isRedDot=optic==="reddot";
-      /* Every optic ADS (red dot / 2x / 3x / 4x / DLQ built-in) shows
-         the same red ring + red dot reticle; iron sights keep the
-         physical post, hip fire keeps the green crosshair. */
-      scopeOv.style.opacity=(oMag>1||isRedDot)?adsPose:0;
-      scopeOv.className=oMag>=3?"deep":isRedDot?"reddot":"";
-      if(oMag>1||isRedDot){
-        /* Size the clipped reticle circle to the real rear-lens glass
-           (or red-dot window) (lens radius + ADS distance + viewmodel
-           FOV -> % of stage height = vmin), so the ring stays inside
-           the glass and never sticks out of the scope, at any view
-           distance. */
-        /* pack optic glass: red-dot lens / 2x tube / EOTech window /
-           AWP built-in scope ocular (radius + glass z in gun space) */
-        var lensR,lensZ;
-        if(isRedDot){lensR=.019;lensZ=-.09;}
-        else if(w2==="dlq"&&!optic){lensR=.03;lensZ=.13;}
-        else if(optic==="scope2"){lensR=.023;lensZ=.01;}
-        else{lensR=.023;lensZ=.0;}
-        var vmS=VM_SCALE[w2]||1.3,
-            aZ=lerp(w2==="pistol"?-.5:w2==="smg"?-.54:w2==="dlq"?-.6:-.56,
-                    w2==="pistol"?-.72:w2==="smg"?-.78:w2==="dlq"?-.66:-.82,
-                    vdApplies?vd:.35),
-            dist=-(aZ+lensZ*vmS),
-            halfFov=(vdApplies?lerp(50,57,vd):53)*Math.PI/360,
-            retD=clamp(.94*(lensR*vmS/dist)/Math.tan(halfFov)*100,8,30);
-        if(Math.abs(retD-(scopeOv._retD||0))>.05){scopeOv._retD=retD;
-          scopeOv.style.setProperty("--retD",retD.toFixed(2)+"vmin");}
-      }
-      /* DLQ scope sway/breath: slow figure drift while scoped; the
-         shot follows lookDir so sway is real aim movement. */
-      if(w2==="dlq"&&adsPose>.55){
-        var swayAmp=.0038*adsPose*(moving()?1.7:1);
-        G.scopeSwayX=Math.sin(vs.t*1.35)*swayAmp;
-        G.scopeSwayY=Math.sin(vs.t*1.9+1.2)*swayAmp*.8;
-      }else{G.scopeSwayX=0;G.scopeSwayY=0;}
-      camera.rotation.y=player.yaw+G.scopeSwayX+(G.recoilX||0);
-      camera.rotation.x=player.pitch+G.recoil+G.scopeSwayY-landCurve*.012;
-      var spectating=typeof specCamera==="function"&&player.hp<=0&&specCamera(dt);
-      var targetFov=spectating?baseFov:lerp(baseFov+vs.sprint*4.5+vs.slide*5,adsFov,adsPose);
-      if(Math.abs(camera.fov-targetFov)>.02){
-        camera.fov=lerp(camera.fov,targetFov,Math.min(1,dt*16));
-        camera.updateProjectionMatrix();}
-      var vmFov=lerp(60+vs.sprint*2,vdApplies?lerp(50,57,vd):53,adsPose);
-      if(Math.abs(vmCamera.fov-vmFov)>.02){vmCamera.fov=vmFov;vmCamera.updateProjectionMatrix();}
-      /* ---- viewmodel pose: hip lower-right -> ADS centred on sight ---- */
-      /* View Distance Adjustment: 0% = sight close/big (rail large
-         centre-bottom), 100% = sight farther/smaller, more of the
-         enemy and periphery visible — like the CODM reference. */
-      var adsZ=lerp(w2==="pistol"?-.5:w2==="smg"?-.54:w2==="dlq"?-.6:-.56,
-                    w2==="pistol"?-.72:w2==="smg"?-.78:w2==="dlq"?-.66:-.82,vdApplies?vd:.35);
-      var hip={x:.165,y:-.125,z:-.80},ads={x:0,y:-vmParts.sightY,z:adsZ};
-      if(w2==="knife"){hip={x:.225,y:-.16,z:-.58};ads=hip;}
-      if(w2==="smg")hip={x:.16,y:-.12,z:-.78};
-      if(w2==="pistol")hip={x:.165,y:-.105,z:-.64};
-      if(w2==="dlq")hip={x:.16,y:-.13,z:-.86};
-      var swing=vmParts.swing||0;if(swing>0)vmParts.swing=Math.max(0,swing-dt*4.2);
-      if(vmParts.draw>0)vmParts.draw=Math.max(0,vmParts.draw-dt*3.4);
-      var drawCurve=Math.sin(clamp(vmParts.draw||0,0,1)*Math.PI*.5);
-      var swingCurve=Math.sin(swing*Math.PI);
-      var reloadP=G.reloading>0?clamp(1-G.reloading/G.reloadTotal,0,1):0;
-      var reloadCurve=G.reloading>0?Math.sin(reloadP*Math.PI):0;
-      vmParts.kick*=Math.exp(-dt*8.5);if(vmParts.kick<.002)vmParts.kick=0;
-      var kick=vmParts.kick;
-      var sp=vs.sprint*(1-adsPose),sl=vs.slide;
-      /* Slide-ADS invariant: every slide / wall-pull / air / landing /
-         lean offset fades out as ADS rises, so at full ADS the gun is
-         EXACTLY the standing-ADS pose (same sight size + position,
-         centred on the aim point, respecting View Distance + optic)
-         whether standing, sliding, crouching or airborne. Sliding
-         only drops the camera height + slight roll. Wall pull-back
-         near a crate was dragging the scope into the face. */
-      var slVm=sl*(1-adsPose),pullVm=vs.pull*(1-adsPose),
-          airVm=airT*(1-adsPose),landVm=landCurve*(1-adsPose),
-          leanVm=vs.lean*(1-adsPose),kickVm=kick*(w2==="dlq"?1:1-.45*adsPose);
-      // throwable equipped: gun dips down/out, small fist lower-right
-      var utilPoseOn=utilEquipped();
-      vmUtilPose=lerp(vmUtilPose,utilPoseOn?1:0,Math.min(1,dt*(utilPoseOn?11:8)));
-      if(vmUtilPose<.01&&!utilPoseOn)vmUtilPose=0;
-      var up=vmUtilPose;
-      vm.visible=G.phase!=="showroom"&&!(utilPoseOn&&vmUtilPose>.88); // gun holstered / showroom: fully out of frame
-      vmParts.flashPose=lerp(vmParts.flashPose||0,
-        (player.hp>0&&!spectating)?clamp(G.flashBlind/1.4,0,1):0,Math.min(1,dt*10));
-      var fp=vmParts.flashPose;
-      vmFlashArm.visible=fp>.03;
-      if(vmFlashArm.visible){
-        var fe=fp*fp*(3-2*fp);
-        vmFlashArm.position.set(lerp(-.52,-.15,fe),lerp(-.44,.05,fe),lerp(-.38,-.44,fe));
-        vmFlashArm.rotation.set(-.3*fe,.25*fe,.5*fe);
-      }
-      vm.position.set(
-        lerp(hip.x,ads.x,adsPose)+bobX+breathX+vs.swayX
-          +sp*.028+slVm*.02-swingCurve*.13+reloadCurve*.015+up*.13,
-        lerp(hip.y,ads.y,adsPose)+bobY+breathY+vs.swayY+kickVm*.02
+*.02
           -sp*.04-slVm*.055+swingCurve*.05-reloadCurve*.028-landVm*.03+airVm*.014-pullVm*.045-up*.46-drawCurve*.1-fp*.06,
         lerp(hip.z,ads.z,adsPose)+kickVm*.065+sp*.03+slVm*.045+pullVm*.2+up*.09);
       vm.rotation.set(
         lerp(w2==="pistol"?.05:.035,0,adsPose)+kickVm*.15-swingCurve*.5+reloadCurve*.3+drawCurve*.55-up*.5+fp*.24
           -sp*.24-slVm*.1-airVm*.045-pullVm*.38+vs.swayY*1.6,
-        lerp(w2==="pistol"?.16:w2==="knife"?.12:.075,0,adsPose)-swingCurve*.7-reloadCurve*.12
-          +sp*.3+slVm*.08+vs.swayR,
-        lerp(-.02,0,adsPose)+swingCurve*.4+reloadCurve*.17
+        lerp(hipYaw,0,adsPose)-swingCurve*.7-reloadCurve*.12
+          +sp*.18+slVm*.08+vs.swayR,
+        lerp(w2==="knife"?-.02:-.055,0,adsPose)+swingCurve*.4+reloadCurve*.17
           -sp*.16+slVm*.16-leanVm*.45-up*.07);
       // slide legs kick into the bottom of frame, lagging the gun slightly
       vmLegs.visible=sl>.03;
@@ -313,7 +130,11 @@
     /* Menu/match-end sit behind the key art: skip the 3D render entirely
        (instant load, cool phone). Fallback showcase renders if art fails. */
     var artMenu=showMenu&&!document.body.classList.contains("no-keyart");
-    if(!artMenu){
+    /* Buy/loadout panels are opaque full-screen: skip the 3D + viewmodel
+       render behind them (sim/timers keep running). Cooler phone, and
+       the panel paints instantly instead of waiting on a heavy frame. */
+    var panelPhase=G.phase==="buy"||G.phase==="loadout";
+    if(!artMenu&&!panelPhase){
       if(renderer.shadowMap.enabled&&frameNo%PERF.shadowEvery===0)renderer.shadowMap.needsUpdate=true;
       renderer.render(scene,camera);
       if(!showMenu){ // viewmodel pass (gun may be holstered; throw hand still renders)
